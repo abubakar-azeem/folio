@@ -1,0 +1,6 @@
+Pilot feedback
+
+Two teams requested a weekly digest.
+One team asked for a simpler invite flow.
+
+Next step: test a shorter invitation.
